@@ -1,10 +1,10 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinx-serialization = "1.13.0"
 shadow = "9.6.1"
 zt-exec = "1.13.0"
 guava = "33.7.2-jre"
-flyway = "13.13.0"
+flyway = "13.14.0"
 procyon = "0.6.0"
 postgresql = "42.7.15"
 undertow = "2.4.4.Final"
